@@ -1,91 +1,78 @@
 {
-  "week": "23 – 29 November 2026",
+  "week": "30 November – 6 December 2026",
   "sessions": [
     {
       "day": "Monday",
-      "date": "Mon 23rd November",
-      "title": "Monday 23 November @ 6:10pm",
+      "date": "Mon 30th November",
+      "title": "Monday 30 November @ 6:10pm",
       "time": "6:10pm",
       "location": "Southern Cross",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "300,200,100m VO2MAX Hill Intervals\nLed by Ben",
-      "workout": "300,200,100m VO2MAX Hill Intervals"
+      "description": "3-6 x 1600/1000m repeats @ 10k/HM effort\nLed by Ben",
+      "workout": "3-6 x 1600/1000m repeats @ 10k/HM effort"
     },
     {
       "day": "Tuesday",
-      "date": "Tue 24th November",
-      "title": "Tuesday 24 November @ 6:10pm",
+      "date": "Tue 1st December",
+      "title": "Tuesday 1 December @ 6:10pm",
       "time": "6:10pm",
-      "location": "Riverside",
+      "location": "Nunthorpe Academy",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "8,6,4,2,2,1,1 mins intervals (Broken Tempo)\nLed by Jack",
-      "workout": "8,6,4,2,2,1,1 mins intervals (Broken Tempo)"
+      "description": "6-14 x 200m VO2Max Hill Repeats\nLed by Ben",
+      "workout": "6-14 x 200m VO2Max Hill Repeats"
     },
     {
       "day": "Thursday",
-      "date": "Thu 26th November",
-      "title": "Thursday 26 November @ 6:10pm",
+      "date": "Thu 3rd December",
+      "title": "Thursday 3 December @ 6:10pm",
       "time": "6:10pm",
       "location": "TIE",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "4-8 x (2 minutes, 1 minute) intervals\nLed by Jack",
-      "workout": "4-8 x (2 minutes, 1 minute) intervals"
+      "description": "4-8 x 800s @ 10k pace OR TAPER\nLed by Jack",
+      "workout": "4-8 x 800s @ 10k pace OR TAPER"
     },
     {
       "day": "Friday",
-      "date": "Fri 27th November",
-      "title": "Friday 27 November @ 9:15am",
+      "date": "Fri 4th December",
+      "title": "Friday 4 December @ 9:15am",
       "time": "9:15am",
-      "location": "Pinchinthorpe",
+      "location": "Kirkleatham Museum",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "Social Run + Coffee\nLed by Paul",
-      "workout": "Social Run + Coffee"
+      "description": "Social Run and Coffee\nLed by Paul",
+      "workout": "Social Run and Coffee"
     },
     {
       "day": "Sunday",
-      "date": "Sun 29th November",
-      "title": "Sunderland 10K",
+      "date": "Sun 6th December",
+      "title": "Darlo Half",
       "time": "TBC",
-      "location": "Sunderland",
+      "location": "Darlington",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
       "isHighlight": true,
-      "description": "SUNDERLAND 10K",
-      "workout": "SUNDERLAND 10K"
+      "description": "DARLO HALF",
+      "workout": "DARLO HALF"
     },
     {
       "day": "Sunday",
-      "date": "Sun 29th November",
-      "title": "Leeds Abbey Dash",
-      "time": "TBC",
-      "location": "Leeds",
-      "meetingPoint": "Shared via Whatsapp",
-      "abilityLevel": "All Abilities",
-      "hasWaitingList": false,
-      "isHighlight": true,
-      "description": "LEEDS ABBEY DASH",
-      "workout": "LEEDS ABBEY DASH"
-    },
-    {
-      "day": "Sunday",
-      "date": "Sun 29th November",
-      "title": "Sunday 29 November @ 10:15am",
+      "date": "Sun 6th December",
+      "title": "Sunday 6 December @ 10:15am",
       "time": "10:15am",
       "location": "FunctionHUB",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "Strength and Conditioning (minimum 12 people)",
-      "workout": "Strength and Conditioning (minimum 12 people)"
+      "description": "S&C\nLed by Ben",
+      "workout": "S&C"
     }
   ]
 }
