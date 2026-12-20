@@ -1,66 +1,67 @@
 {
-  "week": "7 – 13 December 2026",
+  "week": "21 – 27 December 2026",
   "sessions": [
     {
       "day": "Monday",
-      "date": "Mon 7th December",
-      "title": "Monday 7 December @ 6:10pm",
+      "date": "Mon 21st December",
+      "title": "Monday 21 December @ 6:10pm",
       "time": "6:10pm",
-      "location": "Nunthorpe Academy",
+      "location": "TIE",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "Hill Fartlek\nLed by Ben",
-      "workout": "Hill Fartlek"
+      "description": "4 x 4,2,1 min intervals\nLed by Ben",
+      "workout": "4 x 4,2,1 min intervals"
     },
     {
       "day": "Tuesday",
-      "date": "Tue 8th December",
-      "title": "Tuesday 8 December @ 6:10pm",
+      "date": "Tue 22nd December",
+      "title": "Tuesday 22 December @ 6:10pm",
       "time": "6:10pm",
-      "location": "Riverside Dock",
+      "location": "The Stray Cafe",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "Tempo/Easy Run\nLed by Jack",
-      "workout": "Tempo/Easy Run"
+      "description": "2-5 mile Tempo/Easy Run\nLed by Jack",
+      "workout": "2-5 mile Tempo/Easy Run"
     },
     {
       "day": "Wednesday",
-      "date": "Wed 9th December",
-      "title": "Wednesday 9 December @ 6:30pm",
-      "time": "6:30pm",
-      "location": "TIE",
+      "date": "Wed 23rd December",
+      "title": "Wednesday 23 December @ 10am",
+      "time": "10am",
+      "location": "Pinchinthorpe",
+      "meetingPoint": "Shared via Whatsapp",
+      "abilityLevel": "All Abilities",
+      "hasWaitingList": false,
+      "description": "2-5 mile Social Easy Run\nLed by Ben",
+      "workout": "2-5 mile Social Easy Run"
+    },
+    {
+      "day": "Friday",
+      "date": "Fri 25th December",
+      "title": "Xmas Run at Albert Park",
+      "time": "9am",
+      "location": "Albert Park",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
       "isHighlight": true,
-      "description": "Festive Naked 5k Run\nLed by David J",
-      "workout": "Festive Naked 5k Run"
+      "description": "Xmas Run at Albert Park",
+      "workout": "Xmas Run at Albert Park"
     },
     {
-      "day": "Thursday",
-      "date": "Thu 10th December",
-      "title": "Thursday 10 December @ 6:10pm",
-      "time": "6:10pm",
-      "location": "TIE",
-      "meetingPoint": "Shared via Whatsapp",
-      "abilityLevel": "All Abilities",
-      "hasWaitingList": false,
-      "description": "2 x 5,4,3,2,1 mins regression\nLed by Jack",
-      "workout": "2 x 5,4,3,2,1 mins regression"
-    },
-    {
-      "day": "Friday",
-      "date": "Fri 11th December",
-      "title": "Friday 11 December @ 9:15am",
-      "time": "9:15am",
+      "day": "Saturday",
+      "date": "Sat 26th December",
+      "title": "Xmas Run at Stewart Park",
+      "time": "9am",
       "location": "Stewart Park",
       "meetingPoint": "Shared via Whatsapp",
       "abilityLevel": "All Abilities",
       "hasWaitingList": false,
-      "description": "Social Run + Coffee ☕\nLed by Paul",
-      "workout": "Social Run + Coffee ☕"
+      "isHighlight": true,
+      "description": "Xmas Run at Stewart Park",
+      "workout": "Xmas Run at Stewart Park"
     }
   ]
 }
